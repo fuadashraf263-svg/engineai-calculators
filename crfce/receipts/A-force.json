@@ -1,0 +1,33 @@
+{
+  "case": "A-force",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "B": 1.5,
+    "A": 0.0003
+  },
+  "steps": [
+    {
+      "inputs": {
+        "B": 1.5,
+        "A": 0.0003
+      },
+      "input_units": {
+        "B": "T",
+        "A": "m^2"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "normal attractive force on an iron pole face across an air gap; B is the gap normal flux density; assumes flux normal to the face and negligible fringing/leakage; the true engaged force is lower once fringing and partial pole overlap are included."
+      ],
+      "result": {
+        "id": "em.maxwell_stress_force",
+        "name": "Maxwell stress pole force",
+        "expression": "F = B^2 A / (2 mu0)",
+        "value": 268.57396646757337,
+        "unit": "N",
+        "source": "Maxwell stress tensor: normal traction at a high-permeability pole face",
+        "validity": "normal attractive force on an iron pole face across an air gap; B is the gap normal flux density; assumes flux normal to the face and negligible fringing/leakage; the true engaged force is lower once fringing and partial pole overlap are included."
+      }
+    }
+  ]
+}

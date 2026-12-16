@@ -1,0 +1,102 @@
+{
+  "case": "A-load",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "diameter_mm": 110,
+    "length_mm": 50,
+    "external_rotor": 1,
+    "gap_mm": 5,
+    "rpm": 9549.29658551372,
+    "target_kW": 20,
+    "cold_K": 30,
+    "hot_K": 300,
+    "cold_load_W": 240,
+    "lift_W": 25
+  },
+  "metrics": {
+    "model": "required shear for target",
+    "mean_shear_kPa": 21.045281731159715,
+    "torque_Nm": 20.0,
+    "ideal_kW": 20.0,
+    "surface_speed_m_s": 55.0,
+    "gap_cylinder_volume_L": 0.47516588885545624,
+    "power_closure_W": 0.0,
+    "stator_outside_mm": 100,
+    "carnot_COP": 0.1111111111111111,
+    "minimum_cooler_W": 2160.0,
+    "cooling_headroom_W": -215
+  },
+  "steps": [
+    {
+      "inputs": {
+        "D": 0.11,
+        "L": 0.05,
+        "tau_avg_kPa": 21.045281731159715
+      },
+      "input_units": {
+        "D": "m",
+        "L": "m",
+        "tau_avg_kPa": "kPa"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      ],
+      "result": {
+        "id": "em.machine_torque_from_shear",
+        "name": "Electric-machine torque from average air-gap shear",
+        "expression": "T = (pi/2) D^2 L tau_avg",
+        "value": 20.0,
+        "unit": "N.m",
+        "source": "MIT 6.061 Chapter 8: T = 2*pi*r^2*L*<tau>; NASA/TM-20230010737",
+        "validity": "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      }
+    },
+    {
+      "inputs": {
+        "T": 20.0,
+        "N": 9549.29658551372
+      },
+      "input_units": {
+        "T": "N.m",
+        "N": "rpm"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "md.power_torque",
+        "name": "Power from torque and speed",
+        "expression": "P = T omega = 2 pi N T / 60",
+        "value": 20000.0,
+        "unit": "W",
+        "source": "rotational mechanics",
+        "validity": ""
+      }
+    },
+    {
+      "inputs": {
+        "Tc": 30.0,
+        "Th": 300.0
+      },
+      "input_units": {
+        "Tc": "K",
+        "Th": "K"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "thermo.cop_refrigeration",
+        "name": "Carnot COP, refrigeration",
+        "expression": "COP = Tc / (Th - Tc)",
+        "value": 0.1111111111111111,
+        "unit": "-",
+        "source": "reversed Carnot cycle (cooling)",
+        "validity": ""
+      }
+    }
+  ]
+}

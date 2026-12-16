@@ -1,0 +1,90 @@
+{
+  "valid_reimported_solids": 134,
+  "rotor_stator_min_mm": 1.0,
+  "active_length_mm": 160,
+  "assembly_units": "mm",
+  "unordered_pairs": 8911,
+  "separated_bounding_boxes": 8519,
+  "occ_distance_tests": 392,
+  "occ_boolean_common_tests": 9,
+  "overlaps_above_threshold": 0,
+  "boolean_tolerance_mm3": 1e-05,
+  "minimum_mm_among_pairs_with_overlapping_bounds": {
+    "rotor + stator": 1.0,
+    "shaft + stator": 57.638963,
+    "disc + stator": 5.0,
+    "key + stator": 57.500559,
+    "magnet + stator": 5.803393,
+    "slot + stator": 0.4,
+    "rotor + shaft": 0.0,
+    "disc + rotor": 0.0,
+    "key + rotor": 0.0,
+    "magnet + rotor": 0.4,
+    "rotor + slot": 5.2,
+    "disc + shaft": 0.0,
+    "key + shaft": 0.0,
+    "disc + slot": 9.2,
+    "magnet + slot": 12.054738,
+    "slot + slot": 0.4
+  },
+  "boolean_results": [
+    {
+      "a": "A01_stator_stack",
+      "b": "A02_rotor_stack",
+      "gap_mm": 1.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "A01_stator_stack",
+      "b": "M04_shaft",
+      "gap_mm": 57.6389625,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "A02_rotor_stack",
+      "b": "M04_shaft",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "A02_rotor_stack",
+      "b": "M03_rotor_end_disc_front",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "A02_rotor_stack",
+      "b": "M03_rotor_end_disc_rear",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "A02_rotor_stack",
+      "b": "M05_rotor_key",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "M04_shaft",
+      "b": "M03_rotor_end_disc_front",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "M04_shaft",
+      "b": "M03_rotor_end_disc_rear",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    },
+    {
+      "a": "M04_shaft",
+      "b": "M05_rotor_key",
+      "gap_mm": 0.0,
+      "common_volume_mm3": 0.0
+    }
+  ],
+  "file": "CRFCE-C-active.step",
+  "cadquery": "2.8.0",
+  "step_sha256": "51a757c889c56ff295ad4232eabbc735e0ec51356bc1f03c1eb457764885a8d1",
+  "scope": "Nominal model checks. The checksum identifies this distributed geometry file. No manufacturing approval."
+}

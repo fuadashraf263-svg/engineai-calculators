@@ -1,0 +1,65 @@
+{
+  "title": "Shaft drive: shaft diameter, standard size, parallel key and bearing life",
+  "status": "done",
+  "stopped_at": null,
+  "reason": null,
+  "assumed": [
+    "Parallel key for the torque: power: 0 = not used: the torque is stated",
+    "Parallel key for the torque: n: 0 = not used: the torque is stated",
+    "Parallel key for the torque: b: 0 = not set: the key section follows from the shaft diameter",
+    "Parallel key for the torque: h: 0 = not set: the key section follows from the shaft diameter",
+    "Parallel key for the torque: hub: 0 = not stated: no hub check",
+    "Parallel key for the torque: form = 1: the lab's listed default",
+    "Parallel key for the torque: model = 1: the lab's listed default",
+    "Bearing L10 life (bearing_life): life exponent p = 3 (ball bearing); no axial load",
+    "Bearing L10 life (bearing_life): Fa: 0 = not used: radial load only",
+    "Bearing L10 life (bearing_life): P_eq: 0 = not used: radial load only",
+    "Bearing L10 life (bearing_life): X: 0 = not used: radial load only",
+    "Bearing L10 life (bearing_life): Y: 0 = not used: radial load only"
+  ],
+  "steps": [
+    {
+      "step": "Shaft diameter (DE-Goodman and yield)",
+      "lab": "shaft_diameter",
+      "decision": null,
+      "why": null,
+      "result": {
+        "quantity": "required solid shaft diameter",
+        "value": 22.920860384137942,
+        "unit": "mm"
+      },
+      "self_check_passed": true
+    },
+    {
+      "step": "Round up to the standard shaft list",
+      "lab": null,
+      "decision": "24 mm",
+      "why": "smallest shaft diameter at or above the required diameter 22.9209 mm: 24 mm"
+    },
+    {
+      "step": "Parallel key for the torque",
+      "lab": "parallel_key",
+      "decision": null,
+      "why": null,
+      "result": {
+        "quantity": "standard length of the 8 x 7 parallel key (form A, round ends)",
+        "value": 40.0,
+        "unit": "mm"
+      },
+      "self_check_passed": true
+    },
+    {
+      "step": "Bearing L10 life (bearing_life)",
+      "lab": "bearing_life",
+      "decision": null,
+      "why": null,
+      "result": {
+        "quantity": "modified rating life L_10m at 90 % reliability (a1 = 1, a_ISO = 1)",
+        "value": 2232.595910493827,
+        "unit": "h"
+      },
+      "self_check_passed": true
+    }
+  ],
+  "scope": "Hypothetical loads, dimensions and limits. These are selected engineering screening fields only."
+}

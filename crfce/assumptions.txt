@@ -1,0 +1,64 @@
+CRFCE   /   DESIGN BASIS AND UNRESOLVED QUESTIONS
+Cryogenic RF-Quiet Cellular Engine   |   16 December 2026
+
+These references distinguish design assumptions from derived quantities.
+The source documents are omitted. All six assemblies are concept layouts.
+Lengths are in millimetres unless otherwise stated. RF quietness remains
+an objective. The comparison provides no RF test results.
+
+A   Superconducting outer rotor
+A1 denotes the preliminary concept. L denotes an arithmetic review.
+The layout uses a 100 mm stator, 5 mm radial gap and 110 mm inner tooth
+circle. The 120 mm outside diameter is illustrative. The 12 proposed
+coils and 11 rotor teeth do not determine a magnetic pole count.
+A1's 20 kW and 20 N·m are targets. Their pairing gives 9,549 rpm.
+A1's normal force estimate of 2,700 N conflicts with the 1.5 T field
+and 300 mm² area. Ideal magnetic pressure gives 268.57 N. Torque needs
+tangential stress. The field, current limit and coil fit remain open.
+The 24.5 W load estimates 10 W for coils, 6 W leads, 2 W supports,
+0.5 W radiation and 6 W allowance. Multiplying an alternative 20 W per
+coil by 12 gives the separate 240 W case. Neither load was measured.
+
+B   Cryogenic reluctance concept
+B1 denotes nominal sizing, B2 the interface study, B3 a loss estimate
+and B4 an alternate loading. Nominal dimensions are a 120 mm rotor,
+122 mm bore and 120 mm active length. The 36 mm shaft and rotor seat
+meet at zero nominal clearance. The separate former has no fixed location.
+B68 uses a 2 T peak field, 60,000 A/m current sheet and 0.5 alignment.
+B96 assumes 42.43 kPa directly. The developed powers are estimates from
+different loading conventions. Neither is an observed output.
+B3 adds 28.265 + 209.2 + 2.296 W, giving 239.761 W. B1 uses 240.09 W.
+Use 20 K absorption, 300 K rejection and 15% of Carnot as assumptions.
+Changing the support hardware requires a new thermal calculation.
+
+C   Traction concept
+C1 denotes design targets, C2 the unresolved checks and C3 the layout.
+The three-phase concept uses 48 slots, eight poles and a 178 mm rotor.
+Peak power, continuous power and peak torque are distinct target values.
+The copper-loss example uses 239.85 A RMS per phase and 12.875 or
+17.935 milliohms per phase. Multiply each I²R result by three to obtain
+the three-phase estimate. Iron, inverter and AC effects are excluded.
+The bearing load examples use a 30.7 kN dynamic rating, 3 kN radial
+load and life exponent 3. The shaft tests use assumed material strengths
+in Pa, moments in N·m and speeds in rpm. A separate key example on the
+55 mm seat does not remedy the stopped shaft workflow.
+
+LONGER LAYOUTS
+A-long · alternative open stator layout
+
+The 60 mm stack is a design choice. A 20% longer active length reduces required mean shear by one sixth in the ideal model. The nominal Ø110 rotor tips and 5 mm gap give a Ø100 stator. The eleven teeth, twelve coil positions and approximate original dimensions come from A1. The Ø120 outside diameter, Ø115 tooth roots, 60% tooth pitch, Ø40 stator bore and twelve 8 mm wide recesses down to radius 34 with 1.5 mm corner radii are illustrative. The recesses alone cannot establish that the coils fit. No coils, sleeve, vacuum chamber or supports are represented. The original 30 K load and lift were carried forward for comparison. Real heat leak and AC loss must be recalculated.
+
+B-long · length from the live B68 inversion
+
+The script consumed length_for_target_mm = 169.74816356745828 directly from receipts/B68.json. No drawing rounding enters the model. The 30 kPa input model assumes a 2 T peak field, a 60,000 A/m peak sheet and 0.5 alignment. It does not use the 42.43 kPa B96 assumption. The original cold load and efficiency have not been rescaled.
+
+The Ø120 rotor, Ø122 bore, Ø186 stator, Ø36 seat and Ø30 shaft ends follow B2’s nominal interfaces. Both shaft extensions, 28 and 32 mm, are new layout choices. The 24 slot proxies at radius 72 measure 19.2 × 7 with corner radius 1.6. The four rotor pockets at radius 48.8 measure 10 × 36 with corner radius 2. Their nominal minimum outer ligament is 3.78524 mm, compared with 0.60 in the baseline. The stator lip measures 1.40 mm against 0.80 originally. A wider bridge changes leakage and saturation. No EM or stress analysis of this change is implied. Closed slots require a credible winding insertion route.
+
+Dividing the two solid volumes by their active lengths and subtracting from the nominal annuli gives a change in total slot area from 2959.6 to 3172.9 mm² and in total rotor pocket area from 1717.7 to 1426.3 mm². The wider bridge therefore costs pocket area. No winding fill was assigned.
+
+C-long · longer magnet layout
+
+The 180 mm stack is an assumed 12.5% extension. It reduces required shear by one ninth at the 180 kW and 350 N·m paired target. Ø178/180 and the Ø270 stator and Ø55 shaft seat follow C3. The 48 empty slots at radius 106.5 measure 30 × 6.4 with 1.2 corner radii. The eight pockets at radius 76 measure 8 × 42 with 1.0 corner radii. Four segments per pole occupy 6 × 40 × 44.5625 each. End margins are 0.50, with 0.25 between adjacent segments. The Ø46 shaft extensions of 42 and 70 are new choices. All pocket, slot and segment dimensions are geometric assumptions. The new solid rotor omits original lightening holes, key, retention hardware, end discs and copper fill. Increased rotor mass, flux paths and heat rejection need separate review.
+
+Relative to the original C inventory the rotor stack volume rises by 43.7% while total magnet volume changes from 348.86 to 342.24 cm³. The longer stack changes the field path and increases inertia risk. The new target needs an electromagnetic and rotor-dynamic analysis.
+

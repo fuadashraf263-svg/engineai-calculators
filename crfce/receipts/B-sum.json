@@ -1,0 +1,133 @@
+{
+  "case": "B-sum",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "diameter_mm": 120,
+    "length_mm": 120,
+    "gap_mm": 1,
+    "rpm": 8000,
+    "poles": 4,
+    "target_kW": 96.5,
+    "cold_K": 20,
+    "hot_K": 300,
+    "cold_load_W": 239.761,
+    "carnot_fraction": 0.15,
+    "B_peak_T": 2,
+    "K_peak_A_m": 60000,
+    "alignment": 0.5
+  },
+  "metrics": {
+    "model": "sinusoidal peak waves",
+    "mean_shear_kPa": 30.0,
+    "torque_Nm": 81.43008158104742,
+    "ideal_kW": 68.21870562032963,
+    "surface_speed_m_s": 50.26548245743668,
+    "gap_cylinder_volume_L": 1.3571680263507904,
+    "power_closure_W": 0.0,
+    "stator_bore_mm": 122,
+    "synchronous_frequency_Hz": 266.6666666666667,
+    "length_for_target_mm": 169.74816356745828,
+    "difference_from_target_kW": -28.28129437967037,
+    "carnot_COP": 0.07142857142857142,
+    "minimum_cooler_W": 3356.654,
+    "assumed_cooler_W": 22377.693333333333
+  },
+  "steps": [
+    {
+      "inputs": {
+        "B_peak": 2.0,
+        "K_peak": 60000.0,
+        "cos_delta": 0.5
+      },
+      "input_units": {
+        "B_peak": "T",
+        "K_peak": "A/m",
+        "cos_delta": "-"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "B_peak is the peak fundamental radial air-gap flux density, K_peak is the peak fundamental tangential surface-current loading, and cos_delta is their signed spatial phase/alignment factor [-1,1]. The 1/2 factor is the average product of two sinusoidal peak waves. This is a preliminary smooth-air-gap rating relation, not a topology-specific torque model; harmonics, saturation, saliency, leakage, end effects, losses, and controls require field analysis."
+      ],
+      "result": {
+        "id": "em.airgap_shear_stress_fundamental",
+        "name": "Average air-gap shear stress from sinusoidal fundamentals",
+        "expression": "tau_avg = 0.5 B_peak K_peak cos_delta",
+        "value": 30.0,
+        "unit": "kPa",
+        "source": "NASA/TM-20230010737 Eq. (3); MIT 6.061 Chapter 8 air-gap shear derivation",
+        "validity": "B_peak is the peak fundamental radial air-gap flux density, K_peak is the peak fundamental tangential surface-current loading, and cos_delta is their signed spatial phase/alignment factor [-1,1]. The 1/2 factor is the average product of two sinusoidal peak waves. This is a preliminary smooth-air-gap rating relation, not a topology-specific torque model; harmonics, saturation, saliency, leakage, end effects, losses, and controls require field analysis."
+      }
+    },
+    {
+      "inputs": {
+        "D": 0.12,
+        "L": 0.12,
+        "tau_avg_kPa": 30.0
+      },
+      "input_units": {
+        "D": "m",
+        "L": "m",
+        "tau_avg_kPa": "kPa"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      ],
+      "result": {
+        "id": "em.machine_torque_from_shear",
+        "name": "Electric-machine torque from average air-gap shear",
+        "expression": "T = (pi/2) D^2 L tau_avg",
+        "value": 81.43008158104742,
+        "unit": "N.m",
+        "source": "MIT 6.061 Chapter 8: T = 2*pi*r^2*L*<tau>; NASA/TM-20230010737",
+        "validity": "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      }
+    },
+    {
+      "inputs": {
+        "T": 81.43008158104742,
+        "N": 8000.0
+      },
+      "input_units": {
+        "T": "N.m",
+        "N": "rpm"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "md.power_torque",
+        "name": "Power from torque and speed",
+        "expression": "P = T omega = 2 pi N T / 60",
+        "value": 68218.70562032962,
+        "unit": "W",
+        "source": "rotational mechanics",
+        "validity": ""
+      }
+    },
+    {
+      "inputs": {
+        "Tc": 20.0,
+        "Th": 300.0
+      },
+      "input_units": {
+        "Tc": "K",
+        "Th": "K"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "thermo.cop_refrigeration",
+        "name": "Carnot COP, refrigeration",
+        "expression": "COP = Tc / (Th - Tc)",
+        "value": 0.07142857142857142,
+        "unit": "-",
+        "source": "reversed Carnot cycle (cooling)",
+        "validity": ""
+      }
+    }
+  ]
+}

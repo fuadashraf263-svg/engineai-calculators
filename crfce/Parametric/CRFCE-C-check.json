@@ -1,0 +1,172 @@
+{
+  "valid_reimported_solids": 35,
+  "active_length_mm": 180,
+  "reimported_stack_length_mm": 180.0,
+  "rotor_stator_min_mm": 1.0,
+  "assembly_units": "mm",
+  "diameter_at_rotor_face_mm": 178,
+  "closed_form_volume_check": {
+    "maximum_relative_difference": 1.0102662044939119e-13,
+    "relative_tolerance": 1e-07,
+    "predicted_mm3": [
+      4077352.572008495,
+      3568966.7802441753,
+      613782.3815097987,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0,
+      10695.0
+    ],
+    "read_back_mm3": [
+      4077352.5720088556,
+      3568966.7802443355,
+      613782.3815097972,
+      10695.0,
+      10694.999999999329,
+      10695.0,
+      10695.000000000206,
+      10695.0,
+      10695.00000000108,
+      10694.999999999998,
+      10695.000000000204,
+      10695.0,
+      10694.999999999329,
+      10695.0,
+      10695.000000000206,
+      10695.0,
+      10695.00000000108,
+      10694.999999999998,
+      10695.000000000204,
+      10695.0,
+      10694.999999999329,
+      10695.0,
+      10695.000000000206,
+      10695.0,
+      10695.00000000108,
+      10694.999999999998,
+      10695.000000000204,
+      10695.0,
+      10694.999999999329,
+      10695.0,
+      10695.000000000206,
+      10695.0,
+      10695.00000000108,
+      10694.999999999998,
+      10695.000000000204
+    ]
+  },
+  "slot_lip": {
+    "count": 48,
+    "minimum_mm": 1.5,
+    "maximum_mm": 1.5
+  },
+  "pocket_bridge": {
+    "count": 8,
+    "minimum_mm": 6.5076691,
+    "maximum_mm": 6.5076691
+  },
+  "magnet_margins_mm": {
+    "body_minimum": 1.0,
+    "axial_between": 0.25,
+    "axial_end": 0.5
+  },
+  "pairs": 595,
+  "bounds_separated": 528,
+  "distance_tests": 67,
+  "common_volume_tests": [
+    {
+      "first": "CL_01_stator",
+      "second": "CL_02_rotor",
+      "gap_mm": 1.0,
+      "volume_mm3": 0.0
+    },
+    {
+      "first": "CL_01_stator",
+      "second": "CL_03_shaft",
+      "gap_mm": 62.5,
+      "volume_mm3": 0.0
+    },
+    {
+      "first": "CL_02_rotor",
+      "second": "CL_03_shaft",
+      "gap_mm": 0.0,
+      "volume_mm3": 0.0
+    }
+  ],
+  "overlaps_above_0.00001_mm3": 0,
+  "case": {
+    "case": "C-long",
+    "inputs": {
+      "diameter_mm": 178,
+      "length_mm": 180,
+      "gap_mm": 1,
+      "rpm": 4911.066815407056,
+      "poles": 8,
+      "target_kW": 180
+    },
+    "metrics": {
+      "model": "required shear for target",
+      "mean_shear_kPa": 39.06930247454962,
+      "torque_Nm": 349.9999999999999,
+      "ideal_kW": 179.99999999999994,
+      "surface_speed_m_s": 45.77142857142857,
+      "gap_cylinder_volume_L": 4.479219973635255,
+      "power_closure_W": 0.0,
+      "stator_bore_mm": 180,
+      "synchronous_frequency_Hz": 327.4044543604704
+    }
+  },
+  "reference": {
+    "case": "C",
+    "inputs": {
+      "diameter_mm": 178,
+      "length_mm": 160,
+      "gap_mm": 1,
+      "rpm": 4911.066815407056,
+      "poles": 8,
+      "target_kW": 180
+    },
+    "metrics": {
+      "model": "required shear for target",
+      "mean_shear_kPa": 43.95296528386832,
+      "torque_Nm": 349.9999999999999,
+      "ideal_kW": 179.99999999999994,
+      "surface_speed_m_s": 45.77142857142857,
+      "gap_cylinder_volume_L": 3.9815288654535594,
+      "power_closure_W": -2.8421709430404007e-11,
+      "stator_bore_mm": 180,
+      "synchronous_frequency_Hz": 327.4044543604704
+    }
+  },
+  "cadquery": "2.8.0",
+  "step_sha256": "35c6b1967d1aaa7c869e68a9caab7984a54df889aebbc345689538339ebf47c5",
+  "scope": "Nominal model checks. The checksum identifies this distributed geometry file. No manufacturing approval."
+}

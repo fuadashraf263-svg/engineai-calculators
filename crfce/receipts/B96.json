@@ -1,0 +1,106 @@
+{
+  "case": "B96",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "diameter_mm": 120,
+    "length_mm": 120,
+    "gap_mm": 1,
+    "rpm": 8000,
+    "poles": 4,
+    "target_kW": 96.5,
+    "cold_K": 20,
+    "hot_K": 300,
+    "cold_load_W": 240.09,
+    "carnot_fraction": 0.15,
+    "shear_kPa": 42.43
+  },
+  "metrics": {
+    "model": "specified mean shear",
+    "mean_shear_kPa": 42.43,
+    "torque_Nm": 115.16927871612808,
+    "ideal_kW": 96.48398931568622,
+    "surface_speed_m_s": 50.26548245743668,
+    "gap_cylinder_volume_L": 1.3571680263507904,
+    "power_closure_W": 1.4210854715202004e-11,
+    "stator_bore_mm": 122,
+    "synchronous_frequency_Hz": 266.6666666666667,
+    "length_for_target_mm": 120.01991296308621,
+    "difference_from_target_kW": -0.01601068431378394,
+    "carnot_COP": 0.07142857142857142,
+    "minimum_cooler_W": 3361.26,
+    "assumed_cooler_W": 22408.4
+  },
+  "steps": [
+    {
+      "inputs": {
+        "D": 0.12,
+        "L": 0.12,
+        "tau_avg_kPa": 42.43
+      },
+      "input_units": {
+        "D": "m",
+        "L": "m",
+        "tau_avg_kPa": "kPa"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      ],
+      "result": {
+        "id": "em.machine_torque_from_shear",
+        "name": "Electric-machine torque from average air-gap shear",
+        "expression": "T = (pi/2) D^2 L tau_avg",
+        "value": 115.16927871612808,
+        "unit": "N.m",
+        "source": "MIT 6.061 Chapter 8: T = 2*pi*r^2*L*<tau>; NASA/TM-20230010737",
+        "validity": "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      }
+    },
+    {
+      "inputs": {
+        "T": 115.16927871612808,
+        "N": 8000.0
+      },
+      "input_units": {
+        "T": "N.m",
+        "N": "rpm"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "md.power_torque",
+        "name": "Power from torque and speed",
+        "expression": "P = T omega = 2 pi N T / 60",
+        "value": 96483.98931568621,
+        "unit": "W",
+        "source": "rotational mechanics",
+        "validity": ""
+      }
+    },
+    {
+      "inputs": {
+        "Tc": 20.0,
+        "Th": 300.0
+      },
+      "input_units": {
+        "Tc": "K",
+        "Th": "K"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "thermo.cop_refrigeration",
+        "name": "Carnot COP, refrigeration",
+        "expression": "COP = Tc / (Th - Tc)",
+        "value": 0.07142857142857142,
+        "unit": "-",
+        "source": "reversed Carnot cycle (cooling)",
+        "validity": ""
+      }
+    }
+  ]
+}

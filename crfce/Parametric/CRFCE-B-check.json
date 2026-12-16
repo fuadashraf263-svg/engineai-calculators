@@ -1,0 +1,127 @@
+{
+  "valid_reimported_solids": 3,
+  "active_length_mm": 169.74816356745828,
+  "reimported_stack_length_mm": 169.748163567449,
+  "rotor_stator_min_mm": 1.0,
+  "assembly_units": "mm",
+  "diameter_at_rotor_face_mm": 120,
+  "closed_form_volume_check": {
+    "maximum_relative_difference": 1.425477710997276e-13,
+    "relative_tolerance": 1e-07,
+    "predicted_mm3": [
+      2089414.7227558012,
+      1504917.9695450442,
+      215194.08591760113
+    ],
+    "read_back_mm3": [
+      2089414.7227557725,
+      1504917.9695450333,
+      215194.08591757045
+    ]
+  },
+  "slot_lip": {
+    "count": 24,
+    "minimum_mm": 1.4,
+    "maximum_mm": 1.4
+  },
+  "pocket_bridge": {
+    "count": 4,
+    "minimum_mm": 3.7852419,
+    "maximum_mm": 3.7852419
+  },
+  "pairs": 3,
+  "bounds_separated": 0,
+  "distance_tests": 3,
+  "common_volume_tests": [
+    {
+      "first": "BL_01_stator",
+      "second": "BL_02_rotor",
+      "gap_mm": 1.0,
+      "volume_mm3": 0.0
+    },
+    {
+      "first": "BL_01_stator",
+      "second": "BL_03_shaft",
+      "gap_mm": 43.0,
+      "volume_mm3": 0.0
+    },
+    {
+      "first": "BL_02_rotor",
+      "second": "BL_03_shaft",
+      "gap_mm": 0.0,
+      "volume_mm3": 0.0
+    }
+  ],
+  "overlaps_above_0.00001_mm3": 0,
+  "case": {
+    "case": "B-long",
+    "inputs": {
+      "diameter_mm": 120,
+      "length_mm": 169.74816356745828,
+      "gap_mm": 1,
+      "rpm": 8000,
+      "poles": 4,
+      "target_kW": 96.5,
+      "cold_K": 20,
+      "hot_K": 300,
+      "cold_load_W": 240.09,
+      "carnot_fraction": 0.15,
+      "B_peak_T": 2,
+      "K_peak_A_m": 60000,
+      "alignment": 0.5
+    },
+    "metrics": {
+      "model": "sinusoidal peak waves",
+      "mean_shear_kPa": 30.0,
+      "torque_Nm": 115.18839006275925,
+      "ideal_kW": 96.5,
+      "surface_speed_m_s": 50.26548245743668,
+      "gap_cylinder_volume_L": 1.9198065010459877,
+      "power_closure_W": 0.0,
+      "stator_bore_mm": 122,
+      "synchronous_frequency_Hz": 266.6666666666667,
+      "length_for_target_mm": 169.74816356745828,
+      "difference_from_target_kW": 0.0,
+      "carnot_COP": 0.07142857142857142,
+      "minimum_cooler_W": 3361.26,
+      "assumed_cooler_W": 22408.4
+    }
+  },
+  "reference": {
+    "case": "B68",
+    "inputs": {
+      "diameter_mm": 120,
+      "length_mm": 120,
+      "gap_mm": 1,
+      "rpm": 8000,
+      "poles": 4,
+      "target_kW": 96.5,
+      "cold_K": 20,
+      "hot_K": 300,
+      "cold_load_W": 240.09,
+      "carnot_fraction": 0.15,
+      "B_peak_T": 2,
+      "K_peak_A_m": 60000,
+      "alignment": 0.5
+    },
+    "metrics": {
+      "model": "sinusoidal peak waves",
+      "mean_shear_kPa": 30.0,
+      "torque_Nm": 81.43008158104742,
+      "ideal_kW": 68.21870562032963,
+      "surface_speed_m_s": 50.26548245743668,
+      "gap_cylinder_volume_L": 1.3571680263507904,
+      "power_closure_W": 0.0,
+      "stator_bore_mm": 122,
+      "synchronous_frequency_Hz": 266.6666666666667,
+      "length_for_target_mm": 169.74816356745828,
+      "difference_from_target_kW": -28.28129437967037,
+      "carnot_COP": 0.07142857142857142,
+      "minimum_cooler_W": 3361.26,
+      "assumed_cooler_W": 22408.4
+    }
+  },
+  "cadquery": "2.8.0",
+  "step_sha256": "65f837f95a781135c4ea79d21a78c080bd5411aba2604264d8819b798c3ff5f4",
+  "scope": "Nominal model checks. The checksum identifies this distributed geometry file. No manufacturing approval."
+}

@@ -1,0 +1,3 @@
+Part,Role,Qty,Placement,Xmin mm,Ymin mm,Zmin mm,Xmax mm,Ymax mm,Zmax mm,Solid volume mm3 (geometry only),Scope
+A01_stator_keepout,stator,1,Assembly,-50.0,-50.0,-25.0,50.0,50.0,25.0,392699.0817,"Full cylinder reserves space only. No mass, windings or support model."
+A02_outer_rotor_study,rotor,1,Assembly,-60.0,-60.0,-25.0,60.0,60.0,25.0,68231.46544,"11 teeth. OD 120, root circle 115 and half-pitch tooth width assumed."

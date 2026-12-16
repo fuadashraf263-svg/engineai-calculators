@@ -1,0 +1,12 @@
+{
+  "diameter_mm": 110,
+  "length_mm": 50,
+  "external_rotor": 1,
+  "gap_mm": 5,
+  "rpm": 9549.29658551372,
+  "target_kW": 20,
+  "cold_K": 30,
+  "hot_K": 300,
+  "cold_load_W": 240,
+  "lift_W": 25
+}

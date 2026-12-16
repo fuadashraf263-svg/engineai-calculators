@@ -1,0 +1,5 @@
+Part,Role,Qty,Placement,Xmin mm,Ymin mm,Zmin mm,Xmax mm,Ymax mm,Zmax mm,Solid volume mm3 (geometry only),Scope
+B01_Stator,stator,1,Assembly,-93.0,-93.0,0.0,93.0,93.0,120.0,1502654.93081,24-slot concept
+B02_Rotor,rotor,1,Assembly,-60.0,-60.0,0.0,60.0,60.0,120.0,1028894.13046,Pockets represent a reluctance proxy
+B03_Shaft,shaft,1,Assembly,-18.0,-18.0,0.0,18.0,18.0,168.0,156074.32303,Zero nominal clearance at rotor seat
+B04_former,former,1,Loose reference,-20.0,-20.0,-4.0,20.0,20.0,4.0,8192.0,Unlocated original. Excluded from assembly and fit tests.

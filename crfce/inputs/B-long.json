@@ -1,0 +1,15 @@
+{
+  "diameter_mm": 120,
+  "length_mm": 169.74816356745828,
+  "gap_mm": 1,
+  "rpm": 8000,
+  "poles": 4,
+  "target_kW": 96.5,
+  "cold_K": 20,
+  "hot_K": 300,
+  "cold_load_W": 240.09,
+  "carnot_fraction": 0.15,
+  "B_peak_T": 2,
+  "K_peak_A_m": 60000,
+  "alignment": 0.5
+}

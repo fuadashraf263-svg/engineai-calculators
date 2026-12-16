@@ -1,0 +1,36 @@
+{
+  "case": "A-ring",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "rho": 7800,
+    "r": 0.06,
+    "omega": 1047.1975511965977
+  },
+  "steps": [
+    {
+      "inputs": {
+        "rho": 7800.0,
+        "r": 0.06,
+        "omega": 1047.1975511965977
+      },
+      "input_units": {
+        "rho": "kg/m^3",
+        "r": "m",
+        "omega": "rad/s"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "thin free rim: wall thickness << radius, no external constraint, isotropic; sigma = rho v^2 with rim speed v = r*omega. For a SOLID rotating disk use the (3+nu)/8 form instead."
+      ],
+      "result": {
+        "id": "mech.rotating_ring_hoop",
+        "name": "Rotating ring/rim hoop stress",
+        "expression": "sigma = rho (r omega)^2",
+        "value": 30.793165731398798,
+        "unit": "MPa",
+        "source": "thin rotating ring / flywheel rim (Roark, Formulas for Stress and Strain)",
+        "validity": "thin free rim: wall thickness << radius, no external constraint, isotropic; sigma = rho v^2 with rim speed v = r*omega. For a SOLID rotating disk use the (3+nu)/8 form instead."
+      }
+    }
+  ]
+}

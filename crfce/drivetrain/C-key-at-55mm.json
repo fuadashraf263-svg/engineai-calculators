@@ -1,0 +1,128 @@
+{
+  "title": "Parallel key for a 55 mm shaft: 16 x 10 key, length from shear and bearing pressure",
+  "status": "ran",
+  "reason": null,
+  "inputs_used": {
+    "d": 0.055,
+    "T": 349.9999999999999,
+    "power": 0.0,
+    "n": 0.0,
+    "tau_allow": 60000000.0,
+    "p_allow": 100000000.0,
+    "b": 0.016,
+    "h": 0.01,
+    "hub": 0.16,
+    "form": 1.0,
+    "model": 1.0
+  },
+  "assumed": [
+    "power",
+    "n",
+    "form",
+    "model"
+  ],
+  "result": {
+    "quantity": "standard length of the 16 x 10 parallel key (form A, round ends)",
+    "value": 50.0,
+    "unit": "mm"
+  },
+  "outputs": {
+    "key_section_b_x_h_mm": "16 x 10",
+    "key_width_b_mm": 16.0,
+    "key_height_h_mm": 10.0,
+    "shaft_keyway_depth_t1_mm": 6.0,
+    "hub_keyway_depth_t2_mm": 4.3,
+    "engaged_height_used_mm": 4.0,
+    "engagement_model": "hub side h - t1 from the table",
+    "torque_N_m": 349.9999999999999,
+    "tangential_force_N": 12727.272727272722,
+    "length_for_shear_mm": 13.257575757575752,
+    "length_for_bearing_pressure_mm": 31.818181818181806,
+    "length_for_bearing_with_half_the_key_height_mm": 25.454545454545446,
+    "length_for_bearing_with_the_hub_depth_h_minus_t1_mm": 31.818181818181806,
+    "required_load_bearing_length_mm": 31.818181818181806,
+    "required_overall_length_mm": 47.818181818181806,
+    "governing_mode": "bearing (crushing) pressure",
+    "load_bearing_length_of_the_standard_key_mm": 34,
+    "shear_stress_at_the_standard_length_MPa": 23.39572192513368,
+    "bearing_pressure_at_the_standard_length_MPa": 93.58288770053473,
+    "bearing_pressure_on_the_shaft_side_MPa": 62.38859180035649,
+    "torque_capacity_of_the_standard_key_N_m": 374.0,
+    "standard_length_range_for_this_section_mm": "45 to 180",
+    "length_over_shaft_diameter": 0.9090909090909091,
+    "length_note": "within 1.5 d",
+    "fits_the_hub": "yes, 50 mm in a 160 mm hub"
+  },
+  "working": [
+    [
+      "Key engagement in the hub, from the table",
+      "k = h - t1",
+      "10 - 6",
+      "4 mm"
+    ],
+    [
+      "Tangential force at the shaft surface",
+      "F = 2 T / d",
+      "2 x 350000 / 55",
+      "12727.3 N"
+    ],
+    [
+      "Length for shear of the key",
+      "l = 2 T / (d b tau_allow)",
+      "2 x 350000 / (55 x 16 x 60)",
+      "13.2576 mm"
+    ],
+    [
+      "Length for bearing pressure",
+      "l = 2 T / (d k p_allow)",
+      "2 x 350000 / (55 x 4 x 100)",
+      "31.8182 mm"
+    ],
+    [
+      "Same with half the key height engaged (textbook model)",
+      "l = 4 T / (d h p_allow)",
+      "4 x 350000 / (55 x 10 x 100)",
+      "25.4545 mm"
+    ],
+    [
+      "Required load-bearing length",
+      "l_req = max(l_shear, l_bearing)",
+      "max(13.2576, 31.8182)",
+      "31.8182 mm"
+    ],
+    [
+      "Required overall length, form A (round ends)",
+      "L = l_req + b",
+      "31.8182 + 16",
+      "47.8182 mm"
+    ],
+    [
+      "Standard length (next preferred length of ISO/R 773 at or above L)",
+      "L_std",
+      "50",
+      "50 mm"
+    ],
+    [
+      "Shear stress at the standard length",
+      "tau = 2 T / (d b l)",
+      "2 x 350000 / (55 x 16 x 34)",
+      "23.3957 MPa"
+    ],
+    [
+      "Bearing pressure at the standard length",
+      "p = 2 T / (d k l)",
+      "2 x 350000 / (55 x 4 x 34)",
+      "93.5829 MPa"
+    ]
+  ],
+  "limits": [
+    "key section b x h and keyway depths by shaft diameter, the range of lengths and the preferred lengths from ISO/R 773:1969 and DIN 6885-1 (same b, h, t1, t2; the length ranges of the 40 x 22, 45 x 25 and 50 x 28 keys from DIN 6885-1); the length from shear tau = 2T/(d b l) and from bearing pressure p = 2T/(d k l), the larger governing, rounded up to the next preferred length: a textbook screening calculation, NOT a code compliance check or a final design",
+    "bearing model: the force 2T/d acts at the shaft surface and presses on an engaged key height k. By default k = h - t1, the part of the key standing in the hub keyway (the hub side is the smaller one for these keys); the textbook model with half the key height, p = 4T/(d h l), is listed beside it and is less conservative for these deep keys (ask for 'half the key height' to use it)",
+    "the allowable shear stress of the key and the allowable bearing pressure (of the weaker of hub, shaft and key material, including your shock and service factor) are yours and are not assumed in a design request",
+    "form A keys have round ends that do not bear: the load-bearing length is L - b; form B (square ends) uses all of L; form A is the default and is listed as assumed (form 1)",
+    "not covered: the shaft's own strength with the keyway (fatigue notch), the hub wall, fits and tolerances, alternating or reversing torque, two keys, splines; keep the key length within about 1.5 d (Shigley, Mechanical Engineering Design)",
+    "self-check: the governing stress is back-substituted at the required length and must equal its allowable; the torque the standard key carries is listed and must cover T",
+    "inputs are listed in SI base units: d, b, h, hub in m; T in N m; power in W; n in rpm; stresses in Pa"
+  ],
+  "scope": "Hypothetical loads, dimensions and limits. These are selected engineering screening fields only."
+}

@@ -1,0 +1,3 @@
+Part,Role,Qty,Placement,Xmin mm,Ymin mm,Zmin mm,Xmax mm,Ymax mm,Zmax mm,Solid volume mm3 (geometry only),Study case,Scope
+AL_01_stator,stator,1,Assembly,-50.0,-50.0,-30.0,50.0,50.0,30.0,304683.47989,A-long,Assumed Ø40 bore and 12 open recesses. No winding.
+AL_02_rotor,rotor,1,Assembly,-60.0,-60.0,-30.0,60.0,60.0,30.0,87179.19614,A-long,11 outer-rotor teeth. 60% angular coverage and 2.5 deep assumed.

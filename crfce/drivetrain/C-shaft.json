@@ -1,0 +1,36 @@
+{
+  "title": "Shaft drive: shaft diameter, standard size, parallel key and bearing life",
+  "status": "stopped",
+  "stopped_at": "Parallel key for the torque",
+  "reason": "the parallel_key lab refused: The key needs a length of at least 91.33 mm, beyond the standard range of a 8 x 7 key (up to 90 mm). Use two keys at 180 degrees, a spline, a shrink fit or a larger shaft; this lab does not size those",
+  "assumed": [],
+  "steps": [
+    {
+      "step": "Shaft diameter (DE-Goodman and yield)",
+      "lab": "shaft_diameter",
+      "decision": null,
+      "why": null,
+      "result": {
+        "quantity": "required solid shaft diameter",
+        "value": 27.597276125025893,
+        "unit": "mm"
+      },
+      "self_check_passed": true
+    },
+    {
+      "step": "Round up to the standard shaft list",
+      "lab": null,
+      "decision": "28 mm",
+      "why": "smallest shaft diameter at or above the required diameter 27.5973 mm: 28 mm"
+    },
+    {
+      "step": "Parallel key for the torque",
+      "lab": "parallel_key",
+      "decision": null,
+      "why": null,
+      "result": null,
+      "self_check_passed": null
+    }
+  ],
+  "scope": "Hypothetical loads, dimensions and limits. These are selected engineering screening fields only."
+}

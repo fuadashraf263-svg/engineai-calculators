@@ -1,0 +1,135 @@
+Part,Role,Qty,Placement,Xmin mm,Ymin mm,Zmin mm,Xmax mm,Ymax mm,Zmax mm,Solid volume mm3 (geometry only),Scope
+A01_stator_stack,stator,1,Assembly,-135.0,-135.0,-80.0,134.940728,135.0,80.0,3027080.87213,Recovered stack with an outside notch
+A02_rotor_stack,rotor,1,Assembly,-89.0,-89.0,-80.0,89.0,89.0,80.0,2483992.59853,Recovered stack with 8 magnet pockets
+M04_shaft,shaft,1,Assembly,-32.5,-32.5,-204.0,32.5,32.5,230.0,698379.57182,Recovered stepped shaft
+M03_rotor_end_disc_front,disc,1,Assembly,-85.0,-85.0,80.0,85.0,85.0,84.0,63580.82102,Rotor end disc
+M03_rotor_end_disc_rear,disc,1,Assembly,-85.0,-85.0,-84.0,85.0,85.0,-80.0,63580.82102,Rotor end disc
+M05_rotor_key,key,1,Assembly,21.5,-8.0,-78.0,31.5,8.0,78.0,24960.0,Rotor key. Torque capacity unverified.
+PM01_1,magnet,1,Assembly,75.0,-23.0,-79.3,81.0,23.0,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM01_2,magnet,1,Assembly,75.0,-23.0,-39.6,81.0,23.0,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM01_3,magnet,1,Assembly,75.0,-23.0,0.1,81.0,23.0,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM01_4,magnet,1,Assembly,75.0,-23.0,39.8,81.0,23.0,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM02_1,magnet,1,Assembly,36.769553,36.769553,-79.3,73.539105,73.539105,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM02_2,magnet,1,Assembly,36.769553,36.769553,-39.6,73.539105,73.539105,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM02_3,magnet,1,Assembly,36.769553,36.769553,0.1,73.539105,73.539105,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM02_4,magnet,1,Assembly,36.769553,36.769553,39.8,73.539105,73.539105,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM03_1,magnet,1,Assembly,-23.0,75.0,-79.3,23.0,81.0,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM03_2,magnet,1,Assembly,-23.0,75.0,-39.6,23.0,81.0,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM03_3,magnet,1,Assembly,-23.0,75.0,0.1,23.0,81.0,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM03_4,magnet,1,Assembly,-23.0,75.0,39.8,23.0,81.0,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM04_1,magnet,1,Assembly,-73.539105,36.769553,-79.3,-36.769553,73.539105,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM04_2,magnet,1,Assembly,-73.539105,36.769553,-39.6,-36.769553,73.539105,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM04_3,magnet,1,Assembly,-73.539105,36.769553,0.1,-36.769553,73.539105,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM04_4,magnet,1,Assembly,-73.539105,36.769553,39.8,-36.769553,73.539105,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM05_1,magnet,1,Assembly,-81.0,-23.0,-79.3,-75.0,23.0,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM05_2,magnet,1,Assembly,-81.0,-23.0,-39.6,-75.0,23.0,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM05_3,magnet,1,Assembly,-81.0,-23.0,0.1,-75.0,23.0,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM05_4,magnet,1,Assembly,-81.0,-23.0,39.8,-75.0,23.0,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM06_1,magnet,1,Assembly,-73.539105,-73.539105,-79.3,-36.769553,-36.769553,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM06_2,magnet,1,Assembly,-73.539105,-73.539105,-39.6,-36.769553,-36.769553,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM06_3,magnet,1,Assembly,-73.539105,-73.539105,0.1,-36.769553,-36.769553,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM06_4,magnet,1,Assembly,-73.539105,-73.539105,39.8,-36.769553,-36.769553,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM07_1,magnet,1,Assembly,-23.0,-81.0,-79.3,23.0,-75.0,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM07_2,magnet,1,Assembly,-23.0,-81.0,-39.6,23.0,-75.0,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM07_3,magnet,1,Assembly,-23.0,-81.0,0.1,23.0,-75.0,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM07_4,magnet,1,Assembly,-23.0,-81.0,39.8,23.0,-75.0,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM08_1,magnet,1,Assembly,36.769553,-73.539105,-79.3,73.539105,-36.769553,-39.8,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM08_2,magnet,1,Assembly,36.769553,-73.539105,-39.6,73.539105,-36.769553,-0.1,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM08_3,magnet,1,Assembly,36.769553,-73.539105,0.1,73.539105,-36.769553,39.6,10902.0,Magnet volume only. Polarisation and retention unverified.
+PM08_4,magnet,1,Assembly,36.769553,-73.539105,39.8,73.539105,-36.769553,79.3,10902.0,Magnet volume only. Polarisation and retention unverified.
+W_slot01_layer1,slot,1,Assembly,94.2,-2.6,-80.0,108.2,2.6,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot01_layer2,slot,1,Assembly,108.6,-2.6,-80.0,122.6,2.6,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot02_layer1,slot,1,Assembly,93.054738,9.717811,-80.0,107.613702,16.700691,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot02_layer2,slot,1,Assembly,107.331544,11.597388,-80.0,121.890508,18.580268,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot03_layer1,slot,1,Assembly,90.317283,21.869347,-80.0,105.186104,30.515628,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot03_layer2,slot,1,Assembly,104.226615,25.596341,-80.0,119.095436,34.242622,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot04_layer1,slot,1,Assembly,86.034475,33.646693,-80.0,100.958742,43.808434,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot04_layer2,slot,1,Assembly,99.33834,39.157334,-80.0,114.262608,49.319076,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot05_layer1,slot,1,Assembly,80.279593,44.848334,-80.0,95.003949,56.351666,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot05_layer2,slot,1,Assembly,92.750359,52.048334,-80.0,107.474715,63.551666,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot06_layer1,slot,1,Assembly,73.151105,55.282608,-80.0,87.423611,67.930705,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot06_layer2,slot,1,Assembly,84.575393,64.048773,-80.0,98.847899,76.69687,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot07_layer1,slot,1,Assembly,64.770981,64.770981,-80.0,78.347431,78.347431,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot07_layer2,slot,1,Assembly,74.953319,74.953319,-80.0,88.529769,88.529769,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot08_layer1,slot,1,Assembly,55.282608,73.151105,-80.0,67.930705,87.423611,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot08_layer2,slot,1,Assembly,64.048773,84.575393,-80.0,76.69687,98.847899,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot09_layer1,slot,1,Assembly,44.848334,80.279593,-80.0,56.351666,95.003949,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot09_layer2,slot,1,Assembly,52.048334,92.750359,-80.0,63.551666,107.474715,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot10_layer1,slot,1,Assembly,33.646693,86.034475,-80.0,43.808434,100.958742,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot10_layer2,slot,1,Assembly,39.157334,99.33834,-80.0,49.319076,114.262608,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot11_layer1,slot,1,Assembly,21.869347,90.317283,-80.0,30.515628,105.186104,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot11_layer2,slot,1,Assembly,25.596341,104.226615,-80.0,34.242622,119.095436,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot12_layer1,slot,1,Assembly,9.717811,93.054738,-80.0,16.700691,107.613702,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot12_layer2,slot,1,Assembly,11.597388,107.331544,-80.0,18.580268,121.890508,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot13_layer1,slot,1,Assembly,-2.6,94.2,-80.0,2.6,108.2,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot13_layer2,slot,1,Assembly,-2.6,108.6,-80.0,2.6,122.6,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot14_layer1,slot,1,Assembly,-16.700691,93.054738,-80.0,-9.717811,107.613702,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot14_layer2,slot,1,Assembly,-18.580268,107.331544,-80.0,-11.597388,121.890508,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot15_layer1,slot,1,Assembly,-30.515628,90.317283,-80.0,-21.869347,105.186104,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot15_layer2,slot,1,Assembly,-34.242622,104.226615,-80.0,-25.596341,119.095436,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot16_layer1,slot,1,Assembly,-43.808434,86.034475,-80.0,-33.646693,100.958742,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot16_layer2,slot,1,Assembly,-49.319076,99.33834,-80.0,-39.157334,114.262608,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot17_layer1,slot,1,Assembly,-56.351666,80.279593,-80.0,-44.848334,95.003949,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot17_layer2,slot,1,Assembly,-63.551666,92.750359,-80.0,-52.048334,107.474715,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot18_layer1,slot,1,Assembly,-67.930705,73.151105,-80.0,-55.282608,87.423611,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot18_layer2,slot,1,Assembly,-76.69687,84.575393,-80.0,-64.048773,98.847899,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot19_layer1,slot,1,Assembly,-78.347431,64.770981,-80.0,-64.770981,78.347431,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot19_layer2,slot,1,Assembly,-88.529769,74.953319,-80.0,-74.953319,88.529769,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot20_layer1,slot,1,Assembly,-87.423611,55.282608,-80.0,-73.151105,67.930705,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot20_layer2,slot,1,Assembly,-98.847899,64.048773,-80.0,-84.575393,76.69687,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot21_layer1,slot,1,Assembly,-95.003949,44.848334,-80.0,-80.279593,56.351666,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot21_layer2,slot,1,Assembly,-107.474715,52.048334,-80.0,-92.750359,63.551666,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot22_layer1,slot,1,Assembly,-100.958742,33.646693,-80.0,-86.034475,43.808434,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot22_layer2,slot,1,Assembly,-114.262608,39.157334,-80.0,-99.33834,49.319076,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot23_layer1,slot,1,Assembly,-105.186104,21.869347,-80.0,-90.317283,30.515628,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot23_layer2,slot,1,Assembly,-119.095436,25.596341,-80.0,-104.226615,34.242622,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot24_layer1,slot,1,Assembly,-107.613702,9.717811,-80.0,-93.054738,16.700691,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot24_layer2,slot,1,Assembly,-121.890508,11.597388,-80.0,-107.331544,18.580268,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot25_layer1,slot,1,Assembly,-108.2,-2.6,-80.0,-94.2,2.6,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot25_layer2,slot,1,Assembly,-122.6,-2.6,-80.0,-108.6,2.6,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot26_layer1,slot,1,Assembly,-107.613702,-16.700691,-80.0,-93.054738,-9.717811,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot26_layer2,slot,1,Assembly,-121.890508,-18.580268,-80.0,-107.331544,-11.597388,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot27_layer1,slot,1,Assembly,-105.186104,-30.515628,-80.0,-90.317283,-21.869347,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot27_layer2,slot,1,Assembly,-119.095436,-34.242622,-80.0,-104.226615,-25.596341,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot28_layer1,slot,1,Assembly,-100.958742,-43.808434,-80.0,-86.034475,-33.646693,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot28_layer2,slot,1,Assembly,-114.262608,-49.319076,-80.0,-99.33834,-39.157334,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot29_layer1,slot,1,Assembly,-95.003949,-56.351666,-80.0,-80.279593,-44.848334,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot29_layer2,slot,1,Assembly,-107.474715,-63.551666,-80.0,-92.750359,-52.048334,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot30_layer1,slot,1,Assembly,-87.423611,-67.930705,-80.0,-73.151105,-55.282608,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot30_layer2,slot,1,Assembly,-98.847899,-76.69687,-80.0,-84.575393,-64.048773,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot31_layer1,slot,1,Assembly,-78.347431,-78.347431,-80.0,-64.770981,-64.770981,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot31_layer2,slot,1,Assembly,-88.529769,-88.529769,-80.0,-74.953319,-74.953319,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot32_layer1,slot,1,Assembly,-67.930705,-87.423611,-80.0,-55.282608,-73.151105,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot32_layer2,slot,1,Assembly,-76.69687,-98.847899,-80.0,-64.048773,-84.575393,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot33_layer1,slot,1,Assembly,-56.351666,-95.003949,-80.0,-44.848334,-80.279593,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot33_layer2,slot,1,Assembly,-63.551666,-107.474715,-80.0,-52.048334,-92.750359,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot34_layer1,slot,1,Assembly,-43.808434,-100.958742,-80.0,-33.646693,-86.034475,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot34_layer2,slot,1,Assembly,-49.319076,-114.262608,-80.0,-39.157334,-99.33834,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot35_layer1,slot,1,Assembly,-30.515628,-105.186104,-80.0,-21.869347,-90.317283,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot35_layer2,slot,1,Assembly,-34.242622,-119.095436,-80.0,-25.596341,-104.226615,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot36_layer1,slot,1,Assembly,-16.700691,-107.613702,-80.0,-9.717811,-93.054738,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot36_layer2,slot,1,Assembly,-18.580268,-121.890508,-80.0,-11.597388,-107.331544,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot37_layer1,slot,1,Assembly,-2.6,-108.2,-80.0,2.6,-94.2,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot37_layer2,slot,1,Assembly,-2.6,-122.6,-80.0,2.6,-108.6,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot38_layer1,slot,1,Assembly,9.717811,-107.613702,-80.0,16.700691,-93.054738,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot38_layer2,slot,1,Assembly,11.597388,-121.890508,-80.0,18.580268,-107.331544,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot39_layer1,slot,1,Assembly,21.869347,-105.186104,-80.0,30.515628,-90.317283,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot39_layer2,slot,1,Assembly,25.596341,-119.095436,-80.0,34.242622,-104.226615,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot40_layer1,slot,1,Assembly,33.646693,-100.958742,-80.0,43.808434,-86.034475,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot40_layer2,slot,1,Assembly,39.157334,-114.262608,-80.0,49.319076,-99.33834,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot41_layer1,slot,1,Assembly,44.848334,-95.003949,-80.0,56.351666,-80.279593,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot41_layer2,slot,1,Assembly,52.048334,-107.474715,-80.0,63.551666,-92.750359,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot42_layer1,slot,1,Assembly,55.282608,-87.423611,-80.0,67.930705,-73.151105,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot42_layer2,slot,1,Assembly,64.048773,-98.847899,-80.0,76.69687,-84.575393,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot43_layer1,slot,1,Assembly,64.770981,-78.347431,-80.0,78.347431,-64.770981,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot43_layer2,slot,1,Assembly,74.953319,-88.529769,-80.0,88.529769,-74.953319,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot44_layer1,slot,1,Assembly,73.151105,-67.930705,-80.0,87.423611,-55.282608,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot44_layer2,slot,1,Assembly,84.575393,-76.69687,-80.0,98.847899,-64.048773,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot45_layer1,slot,1,Assembly,80.279593,-56.351666,-80.0,95.003949,-44.848334,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot45_layer2,slot,1,Assembly,92.750359,-63.551666,-80.0,107.474715,-52.048334,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot46_layer1,slot,1,Assembly,86.034475,-43.808434,-80.0,100.958742,-33.646693,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot46_layer2,slot,1,Assembly,99.33834,-49.319076,-80.0,114.262608,-39.157334,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot47_layer1,slot,1,Assembly,90.317283,-30.515628,-80.0,105.186104,-21.869347,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot47_layer2,slot,1,Assembly,104.226615,-34.242622,-80.0,119.095436,-25.596341,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot48_layer1,slot,1,Assembly,93.054738,-16.700691,-80.0,107.613702,-9.717811,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."
+W_slot48_layer2,slot,1,Assembly,107.331544,-18.580268,-80.0,121.890508,-11.597388,80.0,11648.0,"Slot fill placeholder. No strands, insulation or winding connections."

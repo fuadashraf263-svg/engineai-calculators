@@ -1,0 +1,73 @@
+{
+  "case": "C-cont",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "diameter_mm": 178,
+    "length_mm": 160,
+    "gap_mm": 1,
+    "rpm": 16000,
+    "poles": 8,
+    "target_kW": 80
+  },
+  "metrics": {
+    "model": "required shear for target",
+    "mean_shear_kPa": 5.9959985901206725,
+    "torque_Nm": 47.74648292756861,
+    "ideal_kW": 80.0,
+    "surface_speed_m_s": 149.1209312903955,
+    "gap_cylinder_volume_L": 3.9815288654535594,
+    "power_closure_W": -1.4210854715202004e-11,
+    "stator_bore_mm": 180,
+    "synchronous_frequency_Hz": 1066.6666666666667
+  },
+  "steps": [
+    {
+      "inputs": {
+        "D": 0.178,
+        "L": 0.16,
+        "tau_avg_kPa": 5.9959985901206725
+      },
+      "input_units": {
+        "D": "m",
+        "L": "m",
+        "tau_avg_kPa": "kPa"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      ],
+      "result": {
+        "id": "em.machine_torque_from_shear",
+        "name": "Electric-machine torque from average air-gap shear",
+        "expression": "T = (pi/2) D^2 L tau_avg",
+        "value": 47.74648292756861,
+        "unit": "N.m",
+        "source": "MIT 6.061 Chapter 8: T = 2*pi*r^2*L*<tau>; NASA/TM-20230010737",
+        "validity": "D is rotor/air-gap diameter, L is active stack length, and tau_avg is the circumference-averaged tangential air-gap shear. It converts an admitted average shear into developed electromagnetic torque; it does not establish shaft output after losses or validate a specific machine topology."
+      }
+    },
+    {
+      "inputs": {
+        "T": 47.74648292756861,
+        "N": 16000.0
+      },
+      "input_units": {
+        "T": "N.m",
+        "N": "rpm"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "md.power_torque",
+        "name": "Power from torque and speed",
+        "expression": "P = T omega = 2 pi N T / 60",
+        "value": 80000.0,
+        "unit": "W",
+        "source": "rotational mechanics",
+        "validity": ""
+      }
+    }
+  ]
+}

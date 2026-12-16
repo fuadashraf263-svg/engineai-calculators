@@ -1,0 +1,98 @@
+{
+  "title": "Rolling bearing rating life by ISO 281 (ball bearing)",
+  "status": "ran",
+  "reason": null,
+  "inputs_used": {
+    "C": 30700.0,
+    "Fr": 3000.0,
+    "Fa": 0.0,
+    "P_eq": 0.0,
+    "n": 4911.066815407056,
+    "X": 0.0,
+    "Y": 0.0,
+    "e": 0.0,
+    "Y1": 0.0,
+    "p": 3.0,
+    "reliability": 0.9,
+    "Lh_req": 0.0
+  },
+  "assumed": [
+    "Fa",
+    "P_eq",
+    "X",
+    "Y",
+    "e",
+    "Y1",
+    "reliability",
+    "Lh_req"
+  ],
+  "result": {
+    "quantity": "modified rating life L_10m at 90 % reliability (a1 = 1, a_ISO = 1)",
+    "value": 3636.840620436604,
+    "unit": "h"
+  },
+  "outputs": {
+    "basic_rating_life_L10_million_revolutions": 1071.6460370370369,
+    "basic_rating_life_L10h_h": 3636.840620436604,
+    "modified_rating_life_million_revolutions": 1071.6460370370369,
+    "reliability_percent": 90.0,
+    "a1": 1.0,
+    "equivalent_dynamic_load_P_N": 3000.0,
+    "how_P_was_formed": "Fr (no axial load)",
+    "load_case": "no axial load",
+    "C_over_P": 10.233333333333333,
+    "P_over_C": 0.09771986970684039,
+    "bearing_type": "ball (p = 3)",
+    "load_level": "within the usual range (P <= 0.5 C)",
+    "load_that_gives_this_life_by_bisection_N": 2999.9999999999995,
+    "a1_from_the_three_parameter_Weibull_curve": 1.0
+  },
+  "working": [
+    [
+      "Load ratio",
+      "C / P",
+      "30700 / 3000",
+      "10.2333"
+    ],
+    [
+      "Basic rating life in revolutions",
+      "L10 = (C / P)^p, p = 3",
+      "(30700 / 3000)^3",
+      "1071.65 million revolutions"
+    ],
+    [
+      "Basic rating life in hours",
+      "L10h = 10^6 L10 / (60 n)",
+      "1000000 x 1071.65 / (60 x 4911.07)",
+      "3636.84 h"
+    ],
+    [
+      "Life modification factor for 90 % reliability (ISO 281 table)",
+      "a1",
+      "1",
+      "1"
+    ],
+    [
+      "Modified rating life (a_ISO = 1, not applied)",
+      "L_nm = a1 L10",
+      "1 x 1071.65",
+      "1071.65 million revolutions"
+    ],
+    [
+      "Modified rating life in hours",
+      "L_nmh = a1 L10h",
+      "1 x 3636.84",
+      "3636.84 h"
+    ]
+  ],
+  "limits": [
+    "applies the ISO 281 basic rating life L10 = (C/P)^p with p = 3 for ball and 10/3 for roller bearings, L10h = 10^6 L10/(60 n), and the modified life L_nm = a1 L10 with the ISO 281 reliability factor: a textbook screening calculation, NOT a code compliance check or a final design and not a bearing selection",
+    "a_ISO (lubrication, contamination, fatigue load limit) is NOT applied, that is a_ISO = 1; the real life can be much shorter with poor lubrication or contamination, or longer with clean, well lubricated bearings",
+    "C, and e, X, Y (Y1) when there is an axial load, are your catalogue values for your bearing; none is assumed in a design request. Fa is the resulting axial load on this bearing (work out induced axial loads of angular contact and tapered roller pairs per the catalogue first); for Fa/Fr <= e the single-row value Y1 = 0 applies unless you state Y1",
+    "a1 = 1 for 90 % reliability from the ISO 281:2007 table (90 to 99 %: 1, 0.64, 0.55, 0.47, 0.37, 0.25) as printed by NSK Europe, Technical Insight TI/E/0102; the older ISO 281:1990 values were lower (0.21 at 99 %)",
+    "not covered: thrust bearings, the static load rating and static safety, minimum load, speed limits, temperature derating of C, variable load spectra, oscillating motion, lubrication and seal life",
+    "self-check: the load that gives the computed life is found again by bisection on the life equation and must equal P; the a1 value is also listed beside the three-parameter Weibull curve it was rounded from",
+    "inputs are listed in SI base units: C, Fr, Fa, P_eq in N; n in rpm; reliability as a fraction; Lh_req in hours; p = 3 or 10/3"
+  ],
+  "scope": "Hypothetical loads, dimensions and limits. These are selected engineering screening fields only."
+}

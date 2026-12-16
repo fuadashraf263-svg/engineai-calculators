@@ -1,0 +1,4 @@
+Part,Role,Qty,Placement,Xmin mm,Ymin mm,Zmin mm,Xmax mm,Ymax mm,Zmax mm,Solid volume mm3 (geometry only),Study case,Scope
+BL_01_stator,stator,1,Assembly,-93.0,-93.0,-84.874082,93.0,93.0,84.874082,2089414.72276,B-long,"24 rounded closed slot proxies, 19.2 radial x 7, R1.6."
+BL_02_rotor,rotor,1,Assembly,-60.0,-60.0,-84.874082,60.0,60.0,84.874082,1504917.96955,B-long,"4 rounded reluctance pockets, 10 radial x 36, R2."
+BL_03_shaft,shaft,1,Assembly,-18.0,-18.0,-112.874082,18.0,18.0,116.874082,215194.08592,B-long,Ø36 line fit. Ø30 extensions 28 and 32. No keys.

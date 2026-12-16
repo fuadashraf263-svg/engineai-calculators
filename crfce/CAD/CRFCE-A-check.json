@@ -1,0 +1,27 @@
+{
+  "valid_reimported_solids": 2,
+  "rotor_stator_min_mm": 5.0,
+  "active_length_mm": 50,
+  "assembly_units": "mm",
+  "unordered_pairs": 1,
+  "separated_bounding_boxes": 0,
+  "occ_distance_tests": 1,
+  "occ_boolean_common_tests": 1,
+  "overlaps_above_threshold": 0,
+  "boolean_tolerance_mm3": 1e-05,
+  "minimum_mm_among_pairs_with_overlapping_bounds": {
+    "rotor + stator": 5.0
+  },
+  "boolean_results": [
+    {
+      "a": "A01_stator_keepout",
+      "b": "A02_outer_rotor_study",
+      "gap_mm": 5.0,
+      "common_volume_mm3": 0.0
+    }
+  ],
+  "file": "CRFCE-A-active.step",
+  "cadquery": "2.8.0",
+  "step_sha256": "331a7477b7f7cc89f286821d9d5481339bc9f54c059031a93d3761a54194ba44",
+  "scope": "Nominal model checks. The checksum identifies this distributed geometry file. No manufacturing approval."
+}

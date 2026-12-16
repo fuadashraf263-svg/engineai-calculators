@@ -1,0 +1,33 @@
+{
+  "case": "C-hot",
+  "scope": "Selected numerical fields from an EngineAI Studio calculation. Proposed inputs only. No measured performance.",
+  "inputs": {
+    "I": 239.85,
+    "R": 0.017935
+  },
+  "steps": [
+    {
+      "inputs": {
+        "I": 239.85,
+        "R": 0.017935
+      },
+      "input_units": {
+        "I": "A",
+        "R": "ohm"
+      },
+      "validation_status": "UNVALIDATED",
+      "not_valid_for": [
+        "outside the formula's stated assumptions"
+      ],
+      "result": {
+        "id": "elec.power",
+        "name": "Joule heating",
+        "expression": "P = I^2 R",
+        "value": 1031.7650835375,
+        "unit": "W",
+        "source": "Joule 1841",
+        "validity": ""
+      }
+    }
+  ]
+}
